@@ -68,3 +68,7 @@ Bu proje, disiplinlerarası bir çabanın ürünüdür. Katkıda bulunmak için:
 **Lisans:** MIT (Bilginin hürriyeti adına)
 **Moderatör:** [Karan]
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
